@@ -23,7 +23,17 @@ I work in IT support and build practical tools for business workflows, security 
 
 ## Security research
 
-- Credited reporter on a [pypdf cross-reference stream limit advisory](https://github.com/py-pdf/pypdf/security/advisories/GHSA-p3v2-r3fx-qpm6) (GHSA-p3v2-r3fx-qpm6), fixed in pypdf 7.1.1.
+I report vulnerabilities privately to maintainers and vendors, and list them here once they are public.
+
+| Product | Finding | Reference | Credited as |
+|---|---|---|---|
+| **pypdf** | Entry limit for cross-reference streams could be ignored (resource exhaustion). Fixed in 7.1.1. | [GHSA-p3v2-r3fx-qpm6](https://github.com/py-pdf/pypdf/security/advisories/GHSA-p3v2-r3fx-qpm6) · [CVE-2026-145085](https://www.cve.org/CVERecord?id=CVE-2026-145085) | cheshanj |
+| **JetBrains YouTrack** | Improper session invalidation let a deleted user act as the replacement user. Fixed in 2026.3.21046. | [CVE-2026-146679](https://www.cve.org/CVERecord?id=CVE-2026-146679) · [JetBrains fixed security issues](https://www.jetbrains.com/privacy-security/issues-fixed/?product=YouTrack) | [Account handle on the JetBrains page](https://www.jetbrains.com/privacy-security/issues-fixed/?product=YouTrack) (JT-100525) |
+| **GNS3 server** | Compute forwarding routes bypassed project access control. | [GHSA-9xcg-55jp-q5w4](https://github.com/GNS3/gns3-server/security/advisories/GHSA-9xcg-55jp-q5w4) | cheshanj |
+| **OpenShadingLanguage** | Malformed .oso file with excess initial values caused an out-of-bounds heap write. Fixed in 1.15.9.0. | [Fix PR #2220](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/pull/2220) · [Release 1.15.9.0](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/releases/tag/v1.15.9.0) | Cheshan Panawaththe Widanelage |
+| **Microsoft** | Listed in the Microsoft Security Response Center Special Mentions. | [MSRC Special Mentions](https://msrc.microsoft.com/special-mention) | Cheshan Panawaththe Widanelage |
+
+Names and handles used in credits: Cheshan Panawaththe Widanelage, cheshanj, and the account handle shown on the JetBrains page for JT-100525. They all refer to me.
 
 ## Areas I work in
 
