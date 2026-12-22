@@ -11,7 +11,7 @@ I report vulnerabilities privately to maintainers and vendors, and list them her
 <table>
 <tr>
 <td width="50%" valign="top"><b>pypdf</b><br>Entry limit for cross-reference streams could be ignored (resource exhaustion).<br><sub>Fixed in 7.1.1. Credited as cheshanj.</sub><br><a href="https://github.com/py-pdf/pypdf/security/advisories/GHSA-p3v2-r3fx-qpm6">GHSA-p3v2-r3fx-qpm6</a><br><a href="https://www.cve.org/CVERecord?id=CVE-2026-145085">CVE-2026-145085</a></td>
-<td width="50%" valign="top"><b>JetBrains YouTrack</b><br>Improper session invalidation let a deleted user act as the replacement user.<br><sub>Fixed in 2026.3.21046. Issue JT-100525.</sub><br><a href="https://www.cve.org/CVERecord?id=CVE-2026-146679">CVE-2026-146679</a><br><a href="https://www.jetbrains.com/privacy-security/issues-fixed/?product=YouTrack">JetBrains fixed security issues</a></td>
+<td width="50%" valign="top"><b>JetBrains YouTrack</b><br>Improper session invalidation let a deleted user act as the replacement user.<br><sub>Fixed in 2026.3.21046 (JT-100525). Credited as Cheshan Panawaththe Widanelage.</sub><br><a href="https://www.cve.org/CVERecord?id=CVE-2026-146679">CVE-2026-146679</a><br><a href="https://www.jetbrains.com/privacy-security/issues-fixed/?product=YouTrack">JetBrains fixed security issues</a></td>
 </tr>
 <tr>
 <td valign="top"><b>GNS3 server</b><br>Compute forwarding routes bypassed project access control.<br><sub>Advisory published. Credited as cheshanj.</sub><br><a href="https://github.com/GNS3/gns3-server/security/advisories/GHSA-9xcg-55jp-q5w4">GHSA-9xcg-55jp-q5w4</a></td>
@@ -19,7 +19,7 @@ I report vulnerabilities privately to maintainers and vendors, and list them her
 </tr>
 <tr>
 <td valign="top"><b>Microsoft</b><br>Listed in the Microsoft Security Response Center Special Mentions.<br><sub>Credited as Cheshan Panawaththe Widanelage.</sub><br><a href="https://msrc.microsoft.com/special-mention">MSRC Special Mentions</a></td>
-<td valign="top"><b>Names I go by</b><br>Cheshan Panawaththe Widanelage, Cheshan Jayathilaka, Cheshan Panawaththe, cheshanj, and the account handle shown on the JetBrains page for JT-100525. They all refer to me.</td>
+<td valign="top"><b>Names I go by</b><br>Cheshan Panawaththe Widanelage, Cheshan Jayathilaka, Cheshan Panawaththe, and cheshanj. They all refer to me.</td>
 </tr>
 </table>
 
