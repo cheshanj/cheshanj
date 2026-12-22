@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Cheshan Panawaththe Widanelage. Security research, IT support, applied AI" width="100%">
 
-I'm **Cheshan Panawaththe Widanelage**. I work in IT support and build practical tools for business workflows, security investigations, and everyday operations. My background includes software QA.
+I'm **Cheshan Panawaththe Widanelage**, also known as **Cheshan Jayathilaka** and **Cheshan Panawaththe**. I work in IT support and build practical tools for business workflows, security investigations, and everyday operations. My background includes software QA.
 
 [LinkedIn](https://linkedin.com/in/cheshan-jayathilaka) · [X](https://x.com/CheshanJ)
 
@@ -19,7 +19,7 @@ I report vulnerabilities privately to maintainers and vendors, and list them her
 </tr>
 <tr>
 <td valign="top"><b>Microsoft</b><br>Listed in the Microsoft Security Response Center Special Mentions.<br><sub>Credited as Cheshan Panawaththe Widanelage.</sub><br><a href="https://msrc.microsoft.com/special-mention">MSRC Special Mentions</a></td>
-<td valign="top"><b>Names used in credits</b><br>Cheshan Panawaththe Widanelage, cheshanj, and the account handle shown on the JetBrains page for JT-100525. They all refer to me.</td>
+<td valign="top"><b>Names I go by</b><br>Cheshan Panawaththe Widanelage, Cheshan Jayathilaka, Cheshan Panawaththe, cheshanj, and the account handle shown on the JetBrains page for JT-100525. They all refer to me.</td>
 </tr>
 </table>
 
