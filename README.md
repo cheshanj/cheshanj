@@ -4,20 +4,22 @@ I work in IT systems and automation in British Columbia, Canada. My background i
 
 I’ve reported vulnerabilities in **JetBrains YouTrack, pypdf, GNS3 and OpenShadingLanguage**. I also build tools for remote desktop privacy, developer migrations and job screening. I’m pursuing an **MSc in Cyber Security at SLIIT**.
 
-[LinkedIn](https://linkedin.com/in/cheshan-jayathilaka) · [X](https://x.com/CheshanJ) · [Selected projects](#projects)
+[LinkedIn](https://linkedin.com/in/cheshan-jayathilaka) · [X](https://x.com/CheshanJ) · [Security research](https://github.com/cheshanj/security-research) · [Selected projects](#projects)
 
 <h3><img src="assets/findings.svg" alt="Published security findings" width="100%"></h3>
 
 **4 published findings** · **2 CVEs** · [Microsoft Security Response Center Special Mentions](https://msrc.microsoft.com/special-mention)
 
-I report findings privately and link to the public record once the maintainer discloses them.
+**[Read my security research case studies](https://github.com/cheshanj/security-research)**
+
+Each case traces a finding from its security impact to the maintainer’s response and the regression checks I’d recommend. I [report privately](https://github.com/cheshanj/security-research/blob/main/METHOD.md) and share findings after public disclosure.
 
 | Project | What I reported | Public record |
 | --- | --- | --- |
-| JetBrains YouTrack | A deleted user’s session could act as the replacement user. | [CVE-2026-146679](https://www.cve.org/CVERecord?id=CVE-2026-146679) · [Fix JT-100525](https://www.jetbrains.com/privacy-security/issues-fixed/?product=YouTrack) |
-| pypdf | A PDF cross-reference stream could bypass the entry limit and exhaust resources. | [CVE-2026-145085](https://www.cve.org/CVERecord?id=CVE-2026-145085) · [Advisory](https://github.com/py-pdf/pypdf/security/advisories/GHSA-p3v2-r3fx-qpm6) |
-| GNS3 server | Compute forwarding routes bypassed project access controls. | [Advisory](https://github.com/GNS3/gns3-server/security/advisories/GHSA-9xcg-55jp-q5w4) · [Fix #3324](https://github.com/GNS3/gns3-server/pull/3324) |
-| OpenShadingLanguage | Excess initial values in a malformed `.oso` file caused an out-of-bounds heap write. | [Advisory](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/security/advisories/GHSA-xv29-77cj-m37v) · [Fix #2220](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/pull/2220) · [Release](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/releases/tag/v1.15.9.0) |
+| [JetBrains YouTrack](https://github.com/cheshanj/security-research/blob/main/cases/youtrack.md) | A deleted user’s session could act as the replacement user. | [CVE-2026-146679](https://www.cve.org/CVERecord?id=CVE-2026-146679) · [Fix JT-100525](https://www.jetbrains.com/privacy-security/issues-fixed/?product=YouTrack) |
+| [pypdf](https://github.com/cheshanj/security-research/blob/main/cases/pypdf.md) | A PDF cross-reference stream could bypass the entry limit and exhaust resources. | [CVE-2026-145085](https://www.cve.org/CVERecord?id=CVE-2026-145085) · [Advisory](https://github.com/py-pdf/pypdf/security/advisories/GHSA-p3v2-r3fx-qpm6) |
+| [GNS3 server](https://github.com/cheshanj/security-research/blob/main/cases/gns3.md) | Compute forwarding routes bypassed project access controls. | [Advisory](https://github.com/GNS3/gns3-server/security/advisories/GHSA-9xcg-55jp-q5w4) · [Fix #3324](https://github.com/GNS3/gns3-server/pull/3324) |
+| [OpenShadingLanguage](https://github.com/cheshanj/security-research/blob/main/cases/openshadinglanguage.md) | Excess initial values in a malformed `.oso` file caused an out-of-bounds heap write. | [Advisory](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/security/advisories/GHSA-xv29-77cj-m37v) · [Fix #2220](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/pull/2220) · [Release](https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/releases/tag/v1.15.9.0) |
 
 <sub>My work appears under Cheshan Panawaththe Widanelage, Cheshan Jayathilaka, Cheshan Panawaththe and @cheshanj.</sub>
 
