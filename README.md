@@ -4,7 +4,7 @@ I work in IT systems and automation in British Columbia, Canada. My background i
 
 I’ve reported vulnerabilities in **JetBrains YouTrack, pypdf, GNS3 and OpenShadingLanguage**. I also build tools for remote desktop privacy, developer migrations and job screening. I’m pursuing an **MSc in Cyber Security at SLIIT**.
 
-[LinkedIn](https://linkedin.com/in/cheshan-jayathilaka) · [X](https://x.com/CheshanJ) · [Security research](https://github.com/cheshanj/security-research) · [Selected projects](#projects)
+[Portfolio](https://cheshanj.github.io/) · [LinkedIn](https://linkedin.com/in/cheshan-jayathilaka) · [X](https://x.com/CheshanJ) · [Security research](https://github.com/cheshanj/security-research) · [Selected projects](#projects)
 
 <h3><img src="assets/findings.svg" alt="Published security findings" width="100%"></h3>
 
