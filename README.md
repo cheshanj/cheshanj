@@ -29,6 +29,14 @@ I report vulnerabilities privately to maintainers and vendors, and list them her
 I built JobHunter AI to check how well a job fits a candidate and flag possible scams. The [offline demo](https://github.com/cheshanj/jobhunter-ai-portfolio#try-the-screening-rules) shows why a listing that warns applicants against sending a passport can still trigger a false positive.<br>
 <sub>Python · FastAPI · React · TypeScript · SQLite</sub>
 
+**[BlurIt](https://github.com/cheshanj/BlurIt)**<br>
+When the webcam detects someone near my Windows PC during a RustDesk session, BlurIt hides the desktop on every local monitor while I keep working remotely.<br>
+<sub>Windows · RustDesk · Tailscale</sub>
+
+**[agent-move](https://github.com/cheshanj/agent-move)**<br>
+Moves Claude Code and Codex CLI settings, skills and conversation history to a new computer. It rewrites project paths and supports encrypted backups that save only what changed.<br>
+<sub>Node.js · macOS · Linux · Windows</sub>
+
 **[subtitleAI](https://github.com/cheshanj/subtitleAI)**<br>
 English-to-Sinhala subtitle translation: NLLB-200 fine-tuning code and a local Gradio app for translating and reviewing SRT, VTT, and ASS files.<br>
 <sub>Python · PyTorch · Gradio</sub>
