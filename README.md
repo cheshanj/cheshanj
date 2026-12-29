@@ -25,6 +25,10 @@ I report vulnerabilities privately to maintainers and vendors, and list them her
 
 <h3><img src="assets/projects.svg" alt="Selected projects" width="100%"></h3>
 
+**[JobHunter AI](https://github.com/cheshanj/jobhunter-ai-portfolio)**<br>
+I built JobHunter AI to check how well a job fits a candidate and flag possible scams. The [offline demo](https://github.com/cheshanj/jobhunter-ai-portfolio#try-the-screening-rules) shows why a listing that warns applicants against sending a passport can still trigger a false positive.<br>
+<sub>Python · FastAPI · React · TypeScript · SQLite</sub>
+
 **[subtitleAI](https://github.com/cheshanj/subtitleAI)**<br>
 English-to-Sinhala subtitle translation: NLLB-200 fine-tuning code and a local Gradio app for translating and reviewing SRT, VTT, and ASS files.<br>
 <sub>Python · PyTorch · Gradio</sub>
