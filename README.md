@@ -2,7 +2,7 @@
 
 I work in IT systems and automation in British Columbia, Canada. My background in software QA shapes how I investigate security issues, reproduce failures and test fixes.
 
-I’ve reported vulnerabilities in **JetBrains YouTrack, pypdf, GNS3 and OpenShadingLanguage**. I also build tools for remote desktop privacy, developer migrations and job screening. I’m pursuing an **MSc in Cyber Security at SLIIT**.
+I’ve reported vulnerabilities in **JetBrains YouTrack, pypdf, GNS3 and OpenShadingLanguage**. I also build tools for remote desktop privacy, developer migrations and job screening.
 
 [Portfolio](https://cheshanj.github.io/) · [LinkedIn](https://linkedin.com/in/cheshan-jayathilaka) · [X](https://x.com/CheshanJ) · [Security research](https://github.com/cheshanj/security-research) · [Selected projects](#projects)
 
@@ -63,7 +63,8 @@ Early VS Code extension and PowerShell CLI for structured handoffs between AI ro
 
 <h3><img src="assets/credentials.svg" alt="Credentials" width="100%"></h3>
 
-- **MSc in Cyber Security** · Sri Lanka Institute of Information Technology (SLIIT) · In progress
+- **Postgraduate Diploma in Information Technology** · Cyber Security specialization · Sri Lanka Institute of Information Technology (SLIIT) · July 2020 – October 2021
+- **BEng (Hons) in Software Engineering** · Sheffield Hallam University · January – October 2018 · Top-up following prior study at SLIIT
 - **Security:** [ISC2 Certified in Cybersecurity](https://www.credly.com/badges/d83c5304-d419-4712-82d3-df4568fe927d/public_url) · [Google Cybersecurity Professional V2](https://www.credly.com/badges/f71077f6-815f-41fc-a6ef-0829c0080d4e/public_url) · [Cisco Introduction to Cybersecurity](https://www.credly.com/badges/17d4f31c-da94-4c19-a1ed-095339b04eec/public_url)
 - **IT:** [CompTIA A+](https://www.credly.com/badges/ed566421-7463-4d7e-aa87-22dc46bfc977/public_url) · [Cisco IT Essentials](https://www.credly.com/badges/c16de51b-bbb4-467f-868f-238e963fd0c4/public_url)
 - **Academic:** [WES verified international academic qualifications](https://www.credly.com/badges/086b58ee-ac9b-4adf-b6f0-8749a422f8fa/public_url)
